@@ -18,11 +18,11 @@ service-account = [
     "cryptography>=41,<51",
 ]
 maps-js = [
-    "playwright>=1.50,<2",
+    "playwright>=1.65.2,<2",
 ]
 all = [
     "cryptography>=41,<51",
-    "playwright>=1.50,<2",
+    "playwright>=1.65.2,<2",
 ]
 
 [project.scripts]
